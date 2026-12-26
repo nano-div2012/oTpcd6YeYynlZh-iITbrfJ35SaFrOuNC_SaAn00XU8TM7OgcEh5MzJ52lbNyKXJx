@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "KONVEKSI PINTAR 2027",
+  "packageName": "com.web2apk.konveksipintar2027b9bb",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "vibrate",
+    "wake_lock"
+  ]
 }
